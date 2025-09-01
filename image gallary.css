@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(210, 255, 255);
+    
+}
+#gallary{
+    width: 500px;
+    height: 400px;
+    margin-left: 400px;
+    margin-top: 90px;
+    text-align: center;
+    border: 1px solid #020101;
+    cursor: pointer;
+}
+.desc{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+
+  
+  
